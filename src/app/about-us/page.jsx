@@ -2,7 +2,10 @@ import React from 'react'
 
 const Page = () => {
   return (
-    <div> About-us Page</div>
+    <div className='p-30'>
+      <h1 className='text-9xl mb-5'>Hello</h1>
+      <p className='text-3xl'>This is about-us page</p>
+    </div>
   )
 }
 
